@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sheekada Cabdulaahi</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #2d3436;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .story-box {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+        }
+
+        h1 { color: #0984e3; text-align: center; }
+
+        p { font-size: 1.1rem; text-align: justify; }
+
+        /* Qaybta Faallada (Comment Section) */
+        .comment-section {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .comment-section h3 {
+            margin-top: 0;
+            color: #2d3436;
+            border-bottom: 2px solid #0984e3;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            border: 1px solid #dfe6e9;
+            border-radius: 6px;
+            font-size: 1rem;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #0984e3;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            margin-top: 15px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            width: 100%;
+        }
+
+        button:hover {
+            background-color: #74b9ff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <main class="story-box">
+            <h1>Sheekadayda</h1>
+            <article>
+                <p>
+                    Halkaan qor sheekadaada Cabdulaahi...
+                </p>
+                <p>
+                    Qofka akhristaha ah marka uu dhameeyo akhriska, wuxuu hoos kuugu soo reebi karaa faallo isagoo isticmaalaya foomka hoose.
+                </p>
+            </article>
+        </main>
+
+        <section class="comment-section">
+            <h3>Iga reeb faallo (Gmail ayay iigu imaanaysaa)</h3>
+            
+            <form action="https://formspree.io/f/MIGAYGA_GELI" method="POST">
+                <label>Magacaaga:</label>
+                <input type="text" name="name" placeholder="Magacaaga..." required>
+                
+                <label>Email-kaaga (Hadii aad rabto inaan kuu soo jawaabo):</label>
+                <input type="email" name="_replyto" placeholder="Email-kaaga...">
+                
+                <label>Faalladaada:</label>
+                <textarea name="message" rows="4" placeholder="Maxaad ka qabtaa sheekadan?" required></textarea>
+                
+                <button type="submit">Soo dir Faallada</button>
+            </form>
+        </section>
+
+        <footer style="text-align: center; margin-top: 40px; color: #b2bec3;">
+            &copy; 2026 Cabdulaahi
+        </footer>
+    </div>
+
+</body>
+</html>
